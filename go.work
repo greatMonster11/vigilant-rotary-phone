@@ -5,4 +5,5 @@ use (
 	./packages/dbtool
 	./packages/proto
 	./services/cart
+	./services/shortener
 )
